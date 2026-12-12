@@ -102,6 +102,7 @@ TO_DATE('2021-09-05', 'YYYY-MM-DD'), 'lisa.miller@company.com', '555-0106', 5200
 
 -- HR Administrator (Full Access)
 
+-- Demo passwords so reviewers can run and test the script. Change them before any real use.
 CREATE USER hr_admin IDENTIFIED BY admin123;
 
 GRANT CONNECT, RESOURCE TO hr_admin;
@@ -282,9 +283,12 @@ BEGIN
     FROM employees
     WHERE employee_id = p_employee_id;
 
+    -- salary is monthly. High earners (above 8,000 a month, the same
+    -- threshold used by Count_High_Salaries) get a 10% annual bonus;
+    -- everyone else gets 5%.
     v_bonus := CASE
-        WHEN v_salary > 50000 THEN v_salary * 0.10
-        ELSE v_salary * 0.05
+        WHEN v_salary > 8000 THEN (v_salary * 12) * 0.10
+        ELSE (v_salary * 12) * 0.05
     END;
 
     v_annual_salary := (v_salary * 12) + v_bonus;

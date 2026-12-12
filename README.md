@@ -1,4 +1,4 @@
-Employee Management and Attendance Tracking System
+# Employee Management and Attendance Tracking System
 
 A database-driven system designed to manage employee information and track employee attendance. The project uses Oracle SQL and PL/SQL to demonstrate database design, data management, security, and automated database operations.
 
@@ -114,12 +114,12 @@ The project includes queries to:
 1. Open Oracle SQL Developer or another Oracle database client.
 2. Create or connect to an Oracle database.
 3. Open the SQL project file.
-4. Run the script in the correct order.
+4. Run the script in the correct order. The users in section 5 have simple demo passwords so you can test the roles; change them before any real use.
 5. Review the created tables, sample data, queries, and PL/SQL components.
 
 📁 Project Files
 
-* Employee Attendance Management.sql — Contains the complete database implementation, including tables, sample data, security settings, queries, views, procedures, functions, and triggers.
+* `SQL_project.sql` — Contains the complete database implementation, including tables, sample data, security settings, queries, views, procedures, functions, and triggers.
 
 🎯 Learning Outcomes
 
@@ -136,4 +136,5 @@ This project demonstrates practical knowledge of:
 * Database automation using triggers.
 
 👩‍💻 Author
-Waad Alhmoud
+
+Waad Alhamoud · [LinkedIn](https://www.linkedin.com/in/waad-alhamoud8/)
